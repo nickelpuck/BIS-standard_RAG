@@ -1,0 +1,22 @@
+[
+  {
+    "id": "q1",
+    "expected_standards": ["IS12269", "IS269"]
+  },
+  {
+    "id": "q2",
+    "expected_standards": ["IS1786"]
+  },
+  {
+    "id": "q3",
+    "expected_standards": ["IS10262", "IS456"]
+  },
+  {
+    "id": "q4",
+    "expected_standards": ["IS383", "IS2386-4"]
+  },
+  {
+    "id": "q5",
+    "expected_standards": ["IS1893-1"]
+  }
+]

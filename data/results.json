@@ -1,0 +1,57 @@
+[
+  {
+    "id": "q1",
+    "retrieved_standards": [
+      "IS12269",
+      "IS269",
+      "IS4031-4",
+      "IS2062",
+      "IS6452"
+    ],
+    "latency_seconds": 0.002382993698120117
+  },
+  {
+    "id": "q2",
+    "retrieved_standards": [
+      "IS1786",
+      "IS432-1",
+      "IS2502",
+      "IS1566",
+      "IS1915"
+    ],
+    "latency_seconds": 0.0006809234619140625
+  },
+  {
+    "id": "q3",
+    "retrieved_standards": [
+      "IS10262",
+      "IS432-1",
+      "IS456",
+      "IS12269",
+      "IS2062"
+    ],
+    "latency_seconds": 0.0007379055023193359
+  },
+  {
+    "id": "q4",
+    "retrieved_standards": [
+      "IS2386-4",
+      "IS460",
+      "IS2386-2",
+      "IS2386-1",
+      "IS2386-3"
+    ],
+    "latency_seconds": 0.0008411407470703125
+  },
+  {
+    "id": "q5",
+    "retrieved_standards": [
+      "IS1893-1",
+      "IS13920",
+      "IS875-3",
+      "IS875-2",
+      "IS875-1"
+    ],
+    "latency_seconds": 0.0004980564117431641
+  }
+]
