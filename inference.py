@@ -14,8 +14,8 @@ def main():
     parser.add_argument('--output', type=str, required=True, help='Path to output JSON file')
     args = parser.parse_args()
 
-    # Initialize Engine
-    # Note: For the actual competition, ensure the model and data are accessible
+# Init Eng
+
     engine = BISRAGEngine(data_path='data/bis_standards.json')
 
     with open(args.input, 'r') as f:
@@ -28,7 +28,7 @@ def main():
         
         recs, latency = engine.get_recommendations(query_text, top_k=5)
         
-        # Format as per required schema
+# Format as per req
         results.append({
             "id": query_id,
             "retrieved_standards": [r["id"] for r in recs],
