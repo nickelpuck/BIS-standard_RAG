@@ -3,16 +3,14 @@ import argparse
 import numpy as np
 
 def calculate_metrics(gt_data, pred_data):
-    """
-    gt_data: list of dicts with {'id': ..., 'expected_standards': [...]}
-    pred_data: list of dicts with {'id': ..., 'retrieved_standards': [...], 'latency_seconds': ...}
-    """
+#gt_data: list of dicts with {'id': ..., 'expected_standards': [...]}
+#pred_data: list of dicts with {'id': ..., 'retrieved_standards': [...], 'latency_seconds': ...}
     total_queries = len(gt_data)
     hit_at_3 = 0
     rr_at_5 = []
     latencies = []
 
-    # Map predictions by ID for easy lookup
+# Map predictions by ID for easy lookup
     pred_map = {p['id']: p for p in pred_data}
 
     for gt_item in gt_data:
@@ -26,13 +24,12 @@ def calculate_metrics(gt_data, pred_data):
         pred_item = pred_map[qid]
         retrieved = pred_item['retrieved_standards']
         latencies.append(pred_item.get('latency_seconds', 0))
-
-        # Hit Rate @3
+# Hit Rate @3
         top_3 = retrieved[:3]
         if any(std in expected for std in top_3):
             hit_at_3 += 1
 
-        # MRR @5
+# MRR @5
         found_rank = 0
         for i, std in enumerate(retrieved[:5]):
             if std in expected:
