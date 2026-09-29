@@ -1,4 +1,4 @@
-# BIS Discovery: Presentation Outline (8 Slides)
+#BIS Discovery: PR Outline (8 Slides)
 
 ## Slide 1: Introduction
 - **Problem**: Indian MSEs spend weeks identifying BIS standards for their products.
@@ -42,4 +42,3 @@
 ## Slide 8: Conclusion & Team
 - **Team Name**: Sigma Squad
 - **Vision**: Automating regulatory discovery to support the "Make in India" initiative.
-- **Contact**: [Insert Contact Details]
